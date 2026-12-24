@@ -6,13 +6,13 @@
 
 This capstone project focuses on analyzing sales performance for **EmporiUm**, a virtual student bookstore that combines in-store and online sales. Using **Microsoft Power BI**, the goal is to clean, transform, model, and visualize sales data to help regional leadership understand business performance and make informed decisions.
 
-The analysis examines sales trends across the available four-year period, product-category performance, sales by state within the assigned region, and top-selling general-interest books and their authors.
+The analysis examines sales trends across the available four-year period, product-category performance, sales by state within the West, and top-selling general-interest books and their authors.
 
 ## Business Questions
 
 - How have sales changed over time?
 - Which product categories generate the most sales?
-- How do states within the assigned region compare in sales contribution?
+- How do states within the West region compare in sales contribution?
 - Which general-interest books are top sellers, and who are their authors?
 - What insights could help regional directors, territory managers, and store managers make better decisions?
 
