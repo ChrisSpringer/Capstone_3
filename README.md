@@ -56,17 +56,17 @@ Interactive filtering helps users explore relevant sales information.
 
 *To be completed after the analysis.*
 
-- **Sales trends:** [Add your finding.]
-- **Top-performing categories:** [Add your finding.]
-- **Regional/state comparison:** [Add your finding.]
-- **Top-selling books:** [Add your finding.]
-- **Business recommendations:** [Add your recommendations.]
+- **Sales trends:** 
+- **Top-performing categories:** 
+- **Regional/state comparison:** 
+- **Top-selling books:** 
+- **Business recommendations:** 
 
 ## Project Demonstration
 
-**Video walkthrough:** [Add link to the 10-minute recording](#)
+**Video walkthrough:** 
 
-**Published Power BI report:** [Add report link, if accessible](#)
+**Published Power BI report:**
 
 ## Author
 
