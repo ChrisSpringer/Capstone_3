@@ -8,6 +8,12 @@ This capstone project focuses on analyzing sales performance for **EmporiUm**, a
 
 The analysis examines sales trends across the available four-year period, product-category performance, sales by state within the West, and top-selling general-interest books and their authors.
 
+## West Region
+
+**Regional Manager:** Cassie Chambers
+**Colorado Manager:** Jim Heck
+**Online Sales Managers:** Robin Gilmore, Ryann Kelly
+
 ## Business Questions
 
 - How have sales changed over time?
