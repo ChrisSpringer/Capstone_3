@@ -54,26 +54,20 @@ Interactive filtering helps users explore relevant sales information.
 
 ## Key Findings
 
-*To be completed after the analysis.*
-
-- **Sales trends:** 
-- **Top-performing categories:** 
-- **Regional/state comparison:** 
-- **Top-selling books:** 
-- **Business recommendations:** 
+- **Sales trends:** 2022 & 2025 similar revenue years, ~$18M and 2023-24 have lower sales, could be due to missing on no data for the time period
+- **Top-performing categories:** Technology and Accessories (Laptops) and Textbooks (Business & Economics)
+- **Regional/state comparison:** Online Sales 91.54% In-Store Sales 8.46%, but physical stores in Colorado are performing much better than the online counterpart (71% vs 29%)
+- **Top-selling books:** Stephen Hawking's "Black Holes and Baby Universes" ($54k) and "A Brief History of Time" ($50k), and Sun Tzu's "The Art of War" ($45k)
+- **Business recommendations:** Maintain online sales growth, strengthen physical store performance, prioritize high-performing product categories, and improve operational efficiency.
 
 ## Project Demonstration
 
-**Video walkthrough:** 
+**Video walkthrough:** [10-Minute Video](https://yearuptemp-my.sharepoint.com/:v:/g/personal/cspringer_my_yearupunited_org/IQCeRBrs2t-kRZXRYJ4MRG4RAZTaMB-TPu-fPHOfJRh0r6U?e=c9Iu05)
 
-**Published Power BI report:**
+**Published Power BI report:** [EmporiUm Sales Analysis](https://app.powerbi.com/groups/me/reports/69a4ce70-53a6-4422-adea-8544d727fb3b/7bb8a57ede761102a008?experience=power-bi)
 
 ## Author
 
 **Christopher Springer**  
 Year Up United | Data Analytics Training Academy  
 GitHub: [ChrisSpringer](https://github.com/ChrisSpringer)
-
----
-
-*This README describes the project scope and planned deliverables. Findings and demonstration links will be added when available.*
