@@ -62,7 +62,7 @@ Interactive filtering helps users explore relevant sales information.
 
 ## Project Demonstration
 
-**Video walkthrough:** [10-Minute Video](https://yearuptemp-my.sharepoint.com/:v:/g/personal/cspringer_my_yearupunited_org/IQCeRBrs2t-kRZXRYJ4MRG4RAZTaMB-TPu-fPHOfJRh0r6U?e=c9Iu05)
+**Video walkthrough:** [10-Minute Video](https://yearuptemp-my.sharepoint.com/:v:/g/personal/cspringer_my_yearupunited_org/IQCup64tliVIRbkibwQxJM97AZ-8EX8aDzKALQ4sY4nqaVk?e=ptbGM7)
 
 **Published Power BI report:** [EmporiUm Sales Analysis](https://app.powerbi.com/groups/me/reports/69a4ce70-53a6-4422-adea-8544d727fb3b/7bb8a57ede761102a008?experience=power-bi)
 
